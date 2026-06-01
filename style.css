@@ -1,0 +1,161 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #3b2dbf, #7b2ff7);
+  color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app {
+  width: 100%;
+  max-width: 850px;
+  padding: 20px;
+}
+
+.card {
+  background: #ffffff;
+  color: #222222;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 5px;
+  font-size: 2.5rem;
+  color: #3b2dbf;
+}
+
+.subtitle {
+  margin-top: 0;
+  color: #555555;
+  font-size: 1.1rem;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  border-radius: 12px;
+  padding: 14px 22px;
+  font-size: 1rem;
+  font-weight: bold;
+  background: #3b2dbf;
+  color: white;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.04);
+  opacity: 0.9;
+}
+
+.hidden {
+  display: none;
+}
+
+.top-info {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin: 20px 0;
+  font-weight: bold;
+  color: #3b2dbf;
+}
+
+#question-text {
+  font-size: 1.6rem;
+  margin: 25px 0;
+}
+
+.answers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.answer-btn {
+  min-height: 90px;
+  padding: 18px;
+  font-size: 1rem;
+  border-radius: 15px;
+  color: white;
+  text-align: left;
+}
+
+.answer-btn:nth-child(1) {
+  background: #e63946;
+}
+
+.answer-btn:nth-child(2) {
+  background: #1d4ed8;
+}
+
+.answer-btn:nth-child(3) {
+  background: #f59e0b;
+}
+
+.answer-btn:nth-child(4) {
+  background: #16a34a;
+}
+
+.answer-btn.correct {
+  outline: 5px solid #22c55e;
+  filter: brightness(1.1);
+}
+
+.answer-btn.wrong {
+  outline: 5px solid #ef4444;
+  filter: grayscale(0.4);
+}
+
+.answer-btn:disabled {
+  cursor: not-allowed;
+}
+
+#feedback {
+  min-height: 30px;
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+#next-btn {
+  margin-top: 15px;
+}
+
+#final-score {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #3b2dbf;
+}
+
+#final-message {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+}
+
+@media (max-width: 650px) {
+  .answers {
+    grid-template-columns: 1fr;
+  }
+
+  .top-info {
+    flex-direction: column;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  #question-text {
+    font-size: 1.3rem;
+  }
+}
